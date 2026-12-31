@@ -120,7 +120,7 @@ ndarray = "0.15"
 tokenizers = "0.15"
 
 # HuggingFace Hub
-hf-hub = "0.3"
+hf-hub = "1.0"
 
 # Testing
 criterion = { version = "0.5", features = ["html_reports"] }
